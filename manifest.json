@@ -5,13 +5,18 @@
   "version": "1.0.0",
   "author": "raghuugare",
   "description": "Battery levels of connected Bluetooth mice and keyboards",
-  "kinds": ["bar-widget"],
-  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
   "barWidget": {
     "displayName": "Peripheral Battery",
     "description": "Battery levels of connected Bluetooth mice and keyboards",
     "category": "System",
     "allowMultiple": false,
     "defaultSection": "right"
-  }
+  },
+  "license": "MIT"
 }

@@ -10,6 +10,12 @@ Shows the battery level of connected Bluetooth mice and keyboards in the
 - Hover for device names; click to open the Bluetooth panel.
 - Hides itself when no such device is connected.
 
+## Requirements
+
+Omarchy with the Quickshell-based shell, and `upower` (installed by default on
+Omarchy). No other dependencies; the widget makes no network requests and
+runs no commands except opening the Bluetooth panel on click.
+
 ## Install
 
 ```bash
