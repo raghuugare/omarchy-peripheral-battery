@@ -1,7 +1,9 @@
 # Peripheral Battery — an Omarchy bar widget
 
 Shows the battery level of connected Bluetooth mice and keyboards in the
-[Omarchy](https://omarchy.org) bar, e.g. `󰍽 73%  󰌌 95%`.
+[Omarchy](https://omarchy.org) bar:
+
+![Mouse at 71% and keyboard at 95% in the Omarchy bar](preview.png)
 
 - Reads levels from UPower, so it works with Apple Magic Mouse / Magic Keyboard
   (whose charge comes from the kernel HID driver, not BlueZ) and any other
