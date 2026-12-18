@@ -1,0 +1,26 @@
+# Peripheral Battery — an Omarchy bar widget
+
+Shows the battery level of connected Bluetooth mice and keyboards in the
+[Omarchy](https://omarchy.org) bar, e.g. `󰍽 73%  󰌌 95%`.
+
+- Reads levels from UPower, so it works with Apple Magic Mouse / Magic Keyboard
+  (whose charge comes from the kernel HID driver, not BlueZ) and any other
+  mouse or keyboard that UPower can see.
+- Turns the urgent color when a device is at 15% or below.
+- Hover for device names; click to open the Bluetooth panel.
+- Hides itself when no such device is connected.
+
+## Install
+
+```bash
+omarchy plugin add https://github.com/raghuugare/omarchy-peripheral-battery.git --enable
+```
+
+Update with `omarchy plugin update raghuugare.peripheral-battery`, remove with
+`omarchy plugin remove raghuugare.peripheral-battery`.
+
+Check what UPower reports with `upower -d`.
+
+## License
+
+MIT
